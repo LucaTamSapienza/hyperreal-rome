@@ -3,7 +3,7 @@
 import type { Plugin } from "vite";
 import { CONTACTS, DAY, GOODBYE, OPENING, WORK } from "../../src/words.ts";
 
-const SITE = "https://portfolio-app.luca-tam04.workers.dev/";
+const SITE = "https://hyperreal-rome.luca-tam04.workers.dev/";
 const CREDITS = "https://github.com/LucaTamSapienza/portfolio-app/blob/main/CREDITS.md";
 const plain = (s: string) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
 const link = (url: string, text: string) =>

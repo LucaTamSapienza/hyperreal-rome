@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "portfolio-app",
+  "name": "hyperreal-rome",
   // Luca's personal account. Written here on purpose: with the wrong login a deploy fails instead of landing elsewhere.
   "account_id": "205126186861622e680cd5e6f728770d",
   "compatibility_date": "2026-12-01",
