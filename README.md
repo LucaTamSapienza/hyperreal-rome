@@ -17,9 +17,9 @@ It's a 3D world that runs live in your browser. Nothing here is a video.
 
 How close to a photograph can a coding agent get, alone, inside a web page?
 
-On Christmas Eve 2026 I gave Claude Opus 5.6 a long brief about my life in Rome, one prompt, my copy of Blender and as many tokens as it wanted. It planned the work, modelled the streets, baked the light, played the result, looked at its own pictures and started again. 44 hours and about 790 commits later, the city was online.
+On Christmas Eve 2026 I gave Claude Opus 5.6 a long brief about my life in Rome, one prompt, my copy of Blender and as many tokens as it wanted. It planned the work, modelled the streets, baked the light, played the result, looked at its own pictures and started again. 44 hours and about 790 commits later, the city was finished.
 
-In between it got one bug report and a request to wrap up. My real portfolio is [Tiny Rome](https://github.com/LucaTamSapienza/tiny-rome), which is a toy. This one is here because I wanted to know how far it would go.
+In between it got one bug report and a request to wrap up. My real portfolio is [Tiny Rome](https://github.com/LucaTamSapienza/tiny-rome), the same idea made to look like a toy. This one stays here to show how far an agent got on its own.
 
 ## One day, five places
 
@@ -28,7 +28,7 @@ You start in the saddle at dawn. If you touch nothing, the scooter rides by itse
 <table>
   <tr>
     <td width="50%"><img src="docs/dawn.jpg" alt="The scooter on a suburban road at dawn, with an ancient aqueduct behind." /><br /><b>Dawn, the edge of the city.</b> Finish building my first gaming PC in the garage. The zebra crossing is a piano, and the cat plays it.</td>
-    <td width="50%"><img src="docs/san-lorenzo.jpg" alt="A square in San Lorenzo under a giant mural of a tabby cat." /><br /><b>Afternoon, San Lorenzo.</b> A hundred metres of wall paint themselves while you ride along. Then the storm comes.</td>
+    <td width="50%"><img src="docs/san-lorenzo.jpg" alt="A square in San Lorenzo under a giant mural of a tabby cat." /><br /><b>Afternoon, San Lorenzo.</b> A hundred metres of wall paints itself while you ride along. Then the storm comes.</td>
   </tr>
   <tr>
     <td><img src="docs/martes.jpg" alt="A tree-lined avenue at sunset with parked cars and balconies." /><br /><b>Sunset, the office.</b> Go up to Martes AI and shoot at the hoop.</td>
