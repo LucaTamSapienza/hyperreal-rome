@@ -4,7 +4,7 @@ import type { Plugin } from "vite";
 import { CONTACTS, DAY, GOODBYE, OPENING, WORK } from "../../src/words.ts";
 
 const SITE = "https://hyperreal-rome.luca-tam04.workers.dev/";
-const CREDITS = "https://github.com/LucaTamSapienza/portfolio-app/blob/main/CREDITS.md";
+const CREDITS = "https://github.com/LucaTamSapienza/hyperreal-rome/blob/main/CREDITS.md";
 const plain = (s: string) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
 const link = (url: string, text: string) =>
   `<a href="${plain(url)}"${url.startsWith("http") ? ' rel="noopener" target="_blank"' : ""}>${plain(text)}</a>`;

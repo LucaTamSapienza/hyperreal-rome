@@ -9,7 +9,7 @@ It's a 3D world that runs live in your browser. Nothing here is a video.
 
 ### [▶ Ride it](https://hyperreal-rome.luca-tam04.workers.dev)
 
-[Text version](https://hyperreal-rome.luca-tam04.workers.dev/#text) · [My actual portfolio](https://github.com/LucaTamSapienza/tiny-rome) · [Luca Tam](https://www.linkedin.com/in/luca-tam)
+[Text version](https://hyperreal-rome.luca-tam04.workers.dev/#text) · [My actual portfolio](https://github.com/LucaTamSapienza/portfolio) · [Luca Tam](https://www.linkedin.com/in/luca-tam)
 
 </div>
 
@@ -17,7 +17,7 @@ It's a 3D world that runs live in your browser. Nothing here is a video.
 
 How close to a photograph can a web page get?
 
-My portfolio is [Tiny Rome](https://github.com/LucaTamSapienza/tiny-rome), a toy city on my desk. This is the same idea taken the other way: Rome at street level, from dawn to night.
+My portfolio is [Tiny Rome](https://github.com/LucaTamSapienza/portfolio), a toy city on my desk. This is the same idea taken the other way: Rome at street level, from dawn to night.
 
 ## One day, five places
 

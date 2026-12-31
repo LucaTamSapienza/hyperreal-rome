@@ -6,7 +6,7 @@ You don't make websites and you don't make games: you make places people want to
 
 # What this is
 
-An experiment by Luca Tam: his life in Rome, as a game. His portfolio is another repository, `tiny-rome`. Rome, on a scooter, with a cat in the backpack. One single day, from a dawn at the edge of the city to a night at the Colosseum. Each place holds one gesture that tells one true thing about him. The Colosseum is the portfolio.
+An experiment by Luca Tam: his life in Rome, as a game. His portfolio is another repository, `portfolio`. Rome, on a scooter, with a cat in the backpack. One single day, from a dawn at the edge of the city to a night at the Colosseum. Each place holds one gesture that tells one true thing about him. The Colosseum is the portfolio.
 
 Four rules decide every choice:
 
