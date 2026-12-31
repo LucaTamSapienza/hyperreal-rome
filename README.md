@@ -13,13 +13,11 @@ It's a 3D world that runs live in your browser. Nothing here is a video.
 
 </div>
 
-## The experiment
+## The other Rome
 
-How close to a photograph can a coding agent get, alone, inside a web page?
+How close to a photograph can a web page get?
 
-On Christmas Eve 2026 I gave Claude Opus 5.6 a long brief about my life in Rome, one prompt, my copy of Blender and as many tokens as it wanted. It planned the work, modelled the streets, baked the light, played the result, looked at its own pictures and started again. 44 hours and about 790 commits later, the city was finished.
-
-In between it got one bug report and a request to wrap up. My real portfolio is [Tiny Rome](https://github.com/LucaTamSapienza/tiny-rome), the same idea made to look like a toy. This one stays here to show how far an agent got on its own.
+My portfolio is [Tiny Rome](https://github.com/LucaTamSapienza/tiny-rome), a toy city on my desk. This is the same idea taken the other way: Rome at street level, from dawn to night.
 
 ## One day, five places
 
@@ -46,7 +44,7 @@ You start in the saddle at dawn. If you touch nothing, the scooter rides by itse
 
 ## Does it pass for a photo?
 
-No. In the last of ten rounds the critics, which were agents too, put the frames of each place next to real photographs. They gave the five places between 6.8 and 7.1 out of 10. What gives it away:
+No. In automated reviews against real photographs, the five places scored between 6.8 and 7.1 out of 10. What gives it away:
 
 - wheels and feet don't press on the ground;
 - wet cobblestones shine the wrong way;
@@ -73,7 +71,7 @@ flowchart LR
   K --> J
   L --> J
   F --> E["tools/eyes<br/>plays alone, takes pictures, measures"]
-  E --> C["Critics"]
+  E --> C["Compared with<br/>real photographs"]
   C -. "fix the three worst things" .-> B
 ```
 
@@ -95,11 +93,9 @@ flowchart LR
 
 The phone version was measured on the Mac, not on a real phone.
 
-### The part that made it work
+### A pair of eyes
 
-The agent couldn't trust its own opinion of its own work, so it built itself a pair of eyes. `tools/eyes` opens the game in real Chrome, rides it, takes pictures at fixed distances, films and measures. Each round the pictures went to a critic with no knowledge of the code. The three worst things got fixed, and the round started again.
-
-The rules it followed are in [AGENTS.md](AGENTS.md), written for an agent. The first paragraph is not modest.
+`tools/eyes` opens the game in real Chrome, rides it by itself, takes pictures at fixed distances, films and measures. Each round the pictures were compared with real photographs, the three worst things got fixed, and the round started again.
 
 ## Run it
 
